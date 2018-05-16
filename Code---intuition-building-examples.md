@@ -53,3 +53,17 @@ for turn in range(5):
 3 [ 0.2962963   0.2962963   0.22222222  0.14814815  0.03703704  0.          0.  0.        ]
 4 [ 0.19753086  0.19753086  0.24691358  0.19753086  0.09876543  0.04938272  0.01234568  0.        ]
 ```
+
+The last block of code above can be equivalently expressed as:
+```
+# create pmf for after 4 rolls (5 states, including starting position w 0 resources)
+for turn in range(5):
+    print(turn, pmf)
+    pt = p[turn]  # payout vector of probabilities for roll `turn`
+    for k, kprob in enumerate(pt):  # iterate through the number of resources we can collect:
+        if k == 0:  # for scenario where zero resources are collected
+            pmf_new = pmf*kprob  # initializing the new pmf
+        else:  # we collect > 0 resources
+            pmf_new += np.roll(pmf, k)*kprob  # shift pmf for each payout `k` opportunity
+    pmf = pmf_new  # update pmf 
+``` 
