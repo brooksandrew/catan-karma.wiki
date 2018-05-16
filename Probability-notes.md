@@ -6,6 +6,9 @@ The [Poisson Binomial] distribution is close to representing resource generation
 
 https://www.wavemetrics.com/products/igorpro/dataanalysis/statistics/cdfs.htm
 
+#### Empirical CDF
+
+Deriving an approximate CDF from observed data.  Not directly relevant.
 https://www.mathworks.com/help/stats/examples/nonparametric-estimates-of-cumulative-distribution-functions-and-their-inverses.html
 
 [Poisson Binomial]: https://en.wikipedia.org/wiki/Poisson_binomial_distribution
