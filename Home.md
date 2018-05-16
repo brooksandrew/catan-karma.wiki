@@ -1,0 +1,1 @@
+These wikis are primarily developer (me) resources to keep half baked thoughts from slipping into the ether.  Also relevant links and resources.
