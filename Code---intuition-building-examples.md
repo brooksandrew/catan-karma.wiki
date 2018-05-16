@@ -23,7 +23,7 @@ for turn in range(5):
 
 Now let's assume a player upgrades a settlement to a city on turn 3.  Thus they can only receive 0 or 2 resources per turn after this point.  Note, we've lengthened the length of `pmf`, as each turn can now generate > 1 resource.  This could be set more smartly by calculating the max number of resources that can be collected at each turn.
 
-```
+```python
 # index represents number of resources... index 0 represents 0 resources.  value represents probability of pmf for X=x.
 pmf = np.array([1.0, 0, 0, 0, 0, 0, 0, 0])
 
@@ -55,7 +55,8 @@ for turn in range(5):
 ```
 
 The last block of code above can be equivalently expressed as:
-```
+
+```python
 # create pmf for after 4 rolls (5 states, including starting position w 0 resources)
 for turn in range(5):
     print(turn, pmf)
