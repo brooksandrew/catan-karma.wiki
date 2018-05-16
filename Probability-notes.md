@@ -6,6 +6,12 @@ The [Poisson Binomial] distribution is close to representing resource generation
 
 https://www.wavemetrics.com/products/igorpro/dataanalysis/statistics/cdfs.htm
 
+http://www.stat.cmu.edu/~larry/=stat705/Lecture12.pdf
+
+#### Generating Functions 
+
+See last comment: https://stats.stackexchange.com/questions/177199/success-of-bernoulli-trials-with-different-probabilities
+
 #### Empirical CDF
 
 Deriving an approximate CDF from observed data.  Not directly relevant.
