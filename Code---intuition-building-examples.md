@@ -1,6 +1,6 @@
 Simple example computing the pmf for a scenario where a player has a single settlement (or collection of settlements) that can produce 1 and only 1 resource per dice roll.  The resource payout probability is 1/3.
 
-```
+```python
 # index represents number of resources... index 0 represents 0 resources.  value represents probability of pmf for X=x.
 pmf = np.array([1, 0, 0, 0, 0])
 
