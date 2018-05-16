@@ -1,6 +1,10 @@
 #### Poisson Binomial
 
-The [Poisson Binomial] distribution is close to representing resource generation... but not quite.  It doesn't handle the cases of cities or multiple settlements when the number of successes (parameter k) that can truly occur are not consecutive numbers starting from 0.  For example there is a 0 probability that a player will get 1 resource if they only have cities.  They will receive either 2 or 0 resources. 
+The [Poisson Binomial] distribution is close to representing resource generation... but not quite.  It doesn't handle the cases of cities or multiple settlements when the number of successes (parameter k) that can truly occur are not consecutive numbers starting from 0.  For example there is a 0 probability that a player will get 1 resource if they only have cities.  They will receive either 2 or 0 resources.
+
+#### Hyper Geometric Distribution
+
+https://en.wikipedia.org/wiki/Hypergeometric_distribution 
 
 #### Exact CDF
 
