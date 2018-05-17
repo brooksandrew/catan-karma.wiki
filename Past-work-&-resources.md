@@ -1,3 +1,6 @@
 
-* https://github.com/rosshamish/catan-spectator :
+* https://github.com/rosshamish/catan-spectator:    
   Could be leveraged for front end and collecting player placement data.  Would be nice to add roll capability.
+
+* https://github.com/johngunderman/catan : 
+  Pure flask and JS implementation of catan... if it works would be easier to integrate than `catan-spectator` into our own app (not tkinter).  However it's from 2 years ago and I see ~"this is a hack" smattered throughout some of this code.  Running `python catan/frontend.py` didn't work out of the box for me in a python2 environment.  Looks like a database needs to be instantiated first.
