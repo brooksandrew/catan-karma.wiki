@@ -12,5 +12,7 @@
 * https://github.com/seansegal/tincisnotcatan :  
   Heroku app. written in Java and JS.  Works.  Hosted [here](http://tinc.herokuapp.com/board?).  Nice front-end in browser with interativity for building and rolling
 
+### APIs
+
 * https://github.com/josefwaller/PyCatan
   Python API only
