@@ -1,6 +1,13 @@
 
 ## Code
 
+Reads from stdout in a subprocess as it comes (stream, no locking).
+
+Implements two approaches which work equally well on mac: 
+
+0. `NonBlockingStreamReader` class from [here](http://eyalarubas.com/python-subproc-nonblock.html)
+1. `fcntl` (from a StackOverflow post)
+
 ```python
 """
 Example of how to read from std out of a subprocess
@@ -96,7 +103,7 @@ while True:
     else:
         print(datetime.now(), output)
 ```
-### Output
+## Output
 
 ```
 2018-06-10 14:42:23.624100 b'fast\n'
