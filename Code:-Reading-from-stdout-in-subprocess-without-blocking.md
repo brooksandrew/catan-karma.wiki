@@ -1,5 +1,5 @@
 
-## Output
+## Code
 
 ```python
 """
@@ -96,6 +96,7 @@ while True:
     else:
         print(datetime.now(), output)
 ```
+### Output
 
 ```
 2018-06-10 14:42:23.624100 b'fast\n'
@@ -105,4 +106,15 @@ while True:
 2018-06-10 14:42:26.628648 b'boom\n'
 2018-06-10 14:42:26.628722 b'boom\n'
 2018-06-10 14:42:26.628786 b'boom\n'
+```
+
+### `shell.py`
+
+```python
+import time
+
+print('fast'); print('fast still')
+time.sleep(1); print('back after 1 seconds')
+time.sleep(2); print('back again after 2 seconds')
+print('boom'); print('boom'); print('boom')
 ```
