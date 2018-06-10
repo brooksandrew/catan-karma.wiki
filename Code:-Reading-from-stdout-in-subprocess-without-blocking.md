@@ -5,8 +5,8 @@ Reads from stdout in a subprocess as it comes (stream, no locking).
 
 Implements two approaches which work equally well on mac: 
 
-0. `NonBlockingStreamReader` class from [here](http://eyalarubas.com/python-subproc-nonblock.html)
-1. `fcntl` (from a StackOverflow post)
+1. `NonBlockingStreamReader` class from [here](http://eyalarubas.com/python-subproc-nonblock.html)
+2. `fcntl` (from a StackOverflow post)
 
 ```python
 """
