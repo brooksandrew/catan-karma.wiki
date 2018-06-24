@@ -19,3 +19,11 @@
 
 * https://github.com/josefwaller/PyCatan
   Python API only
+
+
+### Papers
+
+* [Real-time Decision Making for Adversarial Environments
+Using a Plan-based Heuristic](http://download2.nust.na/pub4/sourceforge/j/js/jsettlers/Dissertation/Version%201.0/Dissertation.pdf):
+  * Robert Thomas PhD Thesis, Northwestern
+  * Describes hex coordinate system used in hexgrid
